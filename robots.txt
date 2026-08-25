@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://marconiluca.github.io/sitemap.xml
