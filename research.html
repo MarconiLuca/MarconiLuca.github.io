@@ -1,0 +1,233 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Research | Luca Marconi</title><meta name="description" content="Research program of Luca Marconi in Human-Centered AI, Human-AI Interaction, meaningful human oversight, and Responsible AI."><meta name="theme-color" content="#102a43">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/styles.css">
+<meta property="og:title" content="Research | Luca Marconi"><meta property="og:description" content="Research program of Luca Marconi in Human-Centered AI, Human-AI Interaction, meaningful human oversight, and Responsible AI."><meta property="og:type" content="website">
+<meta property="og:image" content="assets/luca-marconi.webp">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Luca Marconi", "jobTitle": "Postdoctoral Researcher and Adjunct Professor in Artificial Intelligence", "affiliation": {"@type": "CollegeOrUniversity", "name": "University of Milano-Bicocca"}, "sameAs": ["https://orcid.org/0000-0002-0236-6159", "https://www.linkedin.com/in/marconiluca/"]}</script>
+
+
+
+<style>
+.research-hero-grid{
+  display:grid;
+  grid-template-columns:minmax(0,1.4fr) minmax(310px,.6fr);
+  gap:64px;
+  align-items:center;
+}
+.research-constellation{
+  position:relative;
+  min-height:310px;
+  display:grid;
+  place-items:center;
+}
+.constellation-ring{
+  position:absolute;
+  width:268px;
+  height:268px;
+  border:1px solid #d8e0e8;
+  border-radius:50%;
+  background:radial-gradient(circle at center,rgba(16,42,67,.028) 0,rgba(16,42,67,0) 68%);
+}
+.constellation-ring::before{
+  content:"";
+  position:absolute;
+  inset:36px;
+  border:1px dashed #dce3e9;
+  border-radius:50%;
+}
+.constellation-core{
+  position:relative;
+  z-index:3;
+  width:126px;
+  height:126px;
+  border-radius:50%;
+  background:var(--navy);
+  color:#fff;
+  display:grid;
+  place-items:center;
+  text-align:center;
+  padding:16px;
+  font-family:Georgia,"Times New Roman",serif;
+  font-size:1rem;
+  line-height:1.18;
+  box-shadow:0 12px 28px rgba(16,42,67,.16);
+}
+.constellation-node{
+  position:absolute;
+  z-index:4;
+  width:94px;
+  height:94px;
+  border-radius:50%;
+  display:grid;
+  place-items:center;
+  text-align:center;
+  padding:9px;
+  background:#fff;
+  border:1px solid var(--line);
+  box-shadow:0 8px 20px rgba(16,42,67,.07);
+  font-size:.7rem;
+  font-weight:820;
+  line-height:1.15;
+}
+.constellation-node.eval{top:8px;left:50%;transform:translateX(-50%);color:var(--blue)}
+.constellation-node.preserve{bottom:18px;left:18px;color:var(--green)}
+.constellation-node.govern{bottom:18px;right:18px;color:var(--violet)}
+.constellation-caption{
+  position:absolute;
+  bottom:-2px;
+  left:50%;
+  transform:translateX(-50%);
+  white-space:nowrap;
+  color:var(--muted);
+  font-size:.69rem;
+  letter-spacing:.06em;
+  text-transform:uppercase;
+  font-weight:760;
+}
+@media(max-width:920px){
+  .research-hero-grid{grid-template-columns:1fr}
+  .research-constellation{max-width:420px;min-height:290px;margin-top:4px}
+}
+</style>
+
+<style>
+.research-constellation{min-height:330px}
+.constellation-ring{width:276px;height:276px}
+.constellation-core{width:126px;height:126px}
+.constellation-node.eval{
+  top:-14px;
+  left:50%;
+  transform:translateX(-50%);
+}
+.constellation-node.preserve{bottom:16px;left:18px}
+.constellation-node.govern{bottom:16px;right:18px}
+.constellation-caption{bottom:-8px}
+@media(max-width:920px){
+  .research-constellation{min-height:315px}
+  .constellation-node.eval{top:-8px}
+}
+</style>
+
+<style>
+/* Uniform trajectory heading slots: aligns both phase labels and titles */
+@media(min-width:921px){
+  .trajectory .phase .year{display:block;min-height:38px;}
+  .trajectory .phase h3{min-height:52px;}
+}
+</style>
+</head><body><a class="skip" href="#content">Skip to content</a>
+<header class="site-header"><div class="container nav">
+<a class="brand" href="index.html"><span class="brand-mark">LM</span><span>Luca Marconi<small>Human-Centered AI · Human–AI Interaction</small></span></a>
+<button class="menu" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+<nav class="navlinks" aria-label="Primary">
+<a href="index.html">Home</a><a href="research.html" aria-current="page">Research</a><a href="projects.html">Projects</a><a href="publications.html">Publications</a>
+<a href="teaching.html">Teaching &amp; Service</a><a href="about.html">About</a>
+<a class="cvbtn" href="assets/Luca_Marconi_Academic_CV_Public_August_2026.pdf" target="_blank" rel="noopener">CV ↗</a>
+</nav></div></header>
+<main id="content">
+<section class="pagehero"><div class="container research-hero-grid">
+<div><p class="eyebrow">Research</p><h1>Research Program</h1>
+<p>My research program integrates theoretical frameworks, evaluation methodologies, and empirical studies to investigate how humans and AI interact, collaborate, learn, reason, and make decisions under uncertainty. It connects Interaction Quality, Meaningful Human Oversight, and Responsible AI Governance across education and healthcare, with conversational and socio-technical AI as cross-cutting contexts. The overarching aim is to inform the design and governance of AI systems that strengthen rather than substitute human capabilities.</p></div>
+
+<div class="research-constellation" aria-label="Research program visual">
+  <div class="constellation-ring"></div>
+  <div class="constellation-core">Human–AI<br>Collaboration</div>
+  <div class="constellation-node eval">Interaction<br>Quality</div>
+  <div class="constellation-node preserve">Meaningful<br>Oversight</div>
+  <div class="constellation-node govern">Responsible<br>Governance</div>
+  <div class="constellation-caption">Education · Healthcare · Socio-technical AI</div>
+</div>
+
+</div></section>
+
+<section class="section"><div class="container">
+<div class="section-head"><div><p class="kicker">Research architecture</p><h2>Three pillars, connected by one goal.</h2></div>
+<p>The program links Human–AI evaluation, meaningful oversight, and responsible governance across education, healthcare, and conversational or socio-technical settings.</p></div>
+<div class="diagram">
+<div class="diagram-title"><h3>Human-Centered AI for effective Human–AI collaboration</h3><p>Preserving agency · expertise · critical thinking · responsibility</p></div>
+<div class="arch-grid">
+<div class="arch-col blue"><span class="verb">Evaluate</span><h3>Interaction Quality & Human–AI Evaluation</h3><p>Multidimensional evaluation · conversational agents and LLMs · AI-supported decision-making.</p></div>
+<div class="arch-col green"><span class="verb">Preserve</span><h3>Meaningful Human Oversight</h3><p>Calibrated reliance · automation bias · cognitive offloading · deskilling · expertise preservation.</p></div>
+<div class="arch-col violet"><span class="verb">Govern</span><h3>Responsible AI Governance & Deployment</h3><p>Validation · methodological quality · transparency · standardization · accountability · deployment.</p></div>
+<div class="arch-center">
+<span class="arch-chip">AI in Education</span><span class="arch-chip">Healthcare & Medical AI</span><span class="arch-chip">Conversational & Socio-Technical AI</span>
+</div>
+<div class="arch-goal"><strong>Overarching goal:</strong> AI systems that strengthen rather than substitute human capabilities.</div>
+</div></div>
+</div></section>
+
+<section class="section alt"><div class="container">
+<div class="section-head"><div><p class="kicker">The three pillars</p><h2>Concepts, methods, and applications.</h2></div><p>Each pillar addresses a different layer of the same research problem, from the quality of interaction to the preservation of human capabilities and the conditions for trustworthy deployment.</p></div>
+<div class="twocol"><div>
+<div class="pillar-detail"><h3>Interaction Quality & Human–AI Evaluation</h3><p>Developing theoretical, methodological, and psychometric frameworks for evaluating Human–AI interaction beyond system performance alone, integrating cognitive, behavioral, collaborative, and experiential dimensions.</p></div>
+<div class="pillar-detail"><h3>Meaningful Human Oversight</h3><p>Investigating when and how AI can augment human judgment while preserving agency, competence, expertise, and responsibility, with attention to calibrated reliance, overreliance, automation bias, cognitive offloading, and AI-induced deskilling.</p></div>
+</div><div>
+<div class="pillar-detail"><h3>Responsible AI Governance & Deployment</h3><p>Translating Human-Centered AI principles into rigorous evaluation, validation, transparency, standardization, socio-technical accountability, and responsible real-world deployment.</p></div>
+<div class="pillar-detail"><h3>Application domains</h3><p>Education and healthcare are the primary application domains; conversational agents, Large Language Models, and AI-supported professional or organizational workflows provide cross-cutting contexts.</p></div>
+</div></div>
+</div></section>
+
+<section class="section"><div class="container">
+<div class="section-head"><div><p class="kicker">Research trajectory</p><h2>From methodological foundations to an integrated agenda.</h2></div>
+<p>The trajectory connects earlier work in predictive modelling, complex systems, explainability, and AI in education to the current Human-Centered AI program and its emerging research directions.</p></div>
+<div class="diagram">
+<div class="trajectory">
+<div class="phase"><span class="year">2016–2018 · FOUNDATIONS</span><h3>Predictive modelling & complex systems</h3><ul><li>Forecasting and data-driven modelling</li><li>Social dynamics and complex systems</li><li>Quantitative and computational methods</li></ul></div>
+<div class="phase"><span class="year">2019–2022 · HUMAN-CENTERED TURN</span><h3>Explainable AI, education & collaboration</h3><ul><li>Explainable recommender systems</li><li>Personalized learning</li><li>Teacher–AI collaboration</li><li>Explainability reviews & educational AI</li></ul></div>
+<div class="phase"><span class="year">2023–2024 · EXPANSION</span><h3>Evaluation & high-stakes contexts</h3><ul><li>Methodological quality in Medical AI</li><li>Broader AI & society perspective</li><li>Human–AI configurations</li><li>Collective cognition and adjunct AI</li></ul></div>
+<div class="phase current"><span class="year">2025–PRESENT · CURRENT PROGRAM</span><h3>Integrated Human-Centered AI</h3><ul><li>Interaction Quality</li><li>Meaningful Human Oversight</li><li>Responsible AI Governance</li><li>Education and healthcare applications</li></ul></div>
+</div>
+<div class="branch-band">
+<div class="branch-label">Emerging directions branching from the current program</div>
+<div class="branch-grid">
+<div class="branch-chip">Cognitive Sustainability</div>
+<div class="branch-chip">Human–AI Co-Agency</div>
+<div class="branch-chip">Longitudinal Human–AI Interaction</div>
+<div class="branch-chip">Advanced Human–AI Evaluation</div>
+</div></div>
+<div class="methods"><div class="method">Quantitative & experimental methods</div><div class="method">Qualitative & mixed methods</div><div class="method">Evidence synthesis & meta-research</div><div class="method">Human–AI evaluation</div><div class="method">Framework & instrument development</div></div>
+</div>
+</div></section>
+
+<section class="section alt"><div class="container"><div class="emerging">
+<p class="kicker" style="color:#a14822">Emerging directions</p><h2>Parallel extensions of the current program</h2>
+<div class="emgrid">
+<div class="emcard"><h3>Cognitive Sustainability</h3><p>Long-term preservation and development of human cognitive capabilities in AI-mediated environments.</p></div>
+<div class="emcard"><h3>Human–AI Co-Agency</h3><p>Meaningful distributions of initiative, expertise, autonomy, and responsibility.</p></div>
+<div class="emcard"><h3>Longitudinal Human–AI Interaction</h3><p>Sustained effects on reliance, competence, learning, judgment, and behavior.</p></div>
+<div class="emcard"><h3>Advanced Human–AI Evaluation</h3><p>Richer methodological and psychometric evaluation of interaction and human outcomes.</p></div>
+</div></div></div></section>
+
+
+<section class="section"><div class="container">
+<div class="section-head"><div><p class="kicker">Selected outcomes & recognition</p><h2>Evidence of trajectory</h2></div>
+<p>Publication profile, venues, authorship roles, and selected competitive recognition complement the conceptual architecture of the research program.</p></div>
+<div class="kpi-recognition">
+<div>
+<div class="kpi-period">Recent research output · 2024–2026</div>
+<div class="kpi-grid">
+<div class="kpi-card clean"><div class="kpi-value">80%</div><div class="kpi-label">First or co-first authorship</div><div class="kpi-note">Predominantly first-authored work, with one co-first-authored publication.</div></div>
+<div class="kpi-card clean"><div class="kpi-value">67%</div><div class="kpi-label">Corresponding / co-corresponding authorship</div><div class="kpi-note">Calculated where the venue formally designates a corresponding-author role.</div></div>
+<div class="kpi-card clean"><div class="kpi-value">83%</div><div class="kpi-label">Q1 journal share</div><div class="kpi-note">Recent journal articles and reviews, based on rankings at the time of publication.</div></div>
+</div>
+<div class="kpi-venues"><strong>Selected recent venues:</strong> <em>Artificial Intelligence Review</em> · <em>International Journal of Medical Informatics</em> · <em>Journal of Biomedical Informatics</em> · <em>Journal of Medical Systems</em> · <em>Machine Learning and Knowledge Extraction</em> · AIED.</div>
+</div>
+<div class="recognition-list">
+<div class="recognition-item"><strong>Cover Article · 2026</strong><span>Interaction Quality paper selected by the editors of <em>Machine Learning and Knowledge Extraction</em>.</span></div>
+<div class="recognition-item"><strong>AIED 2025</strong><span>Paper accepted and presented at a CORE A international conference.</span></div>
+<div class="recognition-item"><strong>John McCarthy Research Award · 2022</strong><span>Top-5 national finalist for young Italian researchers in Artificial Intelligence.</span></div>
+<div class="recognition-item"><strong>ELISE Open Call · 2021</strong><span>Selected among 24 European finalists.</span></div>
+</div>
+</div>
+</div></section>
+</main>
+<footer><div class="container footer"><div><strong>Luca Marconi</strong><br>University of Milano-Bicocca · DISCo / MUDI Lab · Milan, Italy</div>
+<div class="footerlinks">
+<a href="mailto:luca.marconi@unimib.it">Email</a>
+<a href="https://orcid.org/0000-0002-0236-6159" target="_blank" rel="noopener">ORCID</a>
+<a href="https://scholar.google.com/citations?user=_bv3GkYAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>
+<a href="https://www.scopus.com/authid/detail.uri?authorId=57190131241" target="_blank" rel="noopener">Scopus</a>
+<a href="https://www.linkedin.com/in/marconiluca/" target="_blank" rel="noopener">LinkedIn</a>
+<a href="https://www.unimib.it/luca-marconi" target="_blank" rel="noopener">UniMiB</a>
+</div></div></footer>
+<script src="assets/site.js"></script></body></html>
